@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="google-site-verification" content="strx-swap-verification"/>
+
+<!-- ═══ SEO ═══ -->
+<title>STRX-Swap – #1 TRON DeFi DEX | Swap, Stake & Earn on TRON Network</title>
+<meta name="description" content="STRX-Swap is TRON's most powerful DEX aggregator & staking protocol. Swap TRC20 tokens instantly, stake STRX to earn daily rewards. Best rates, zero KYC, non-custodial DeFi on TRON."/>
+<meta name="keywords" content="STRX Swap, STRX-Swap, STRX TRON, STRX token, TRON DEX, TRC20 swap, STRX staking, STRX rewards, TRON DeFi, STRX yield, swap TRON tokens, STRX stake, earn STRX, TRON liquidity, STRX protocol, strx-swap.vercel.app"/>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+<link rel="canonical" href="https://strx-swap.vercel.app/"/>
+<meta name="author" content="STRX-Swap Protocol"/>
+
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="STRX-Swap – Swap & Stake on TRON DeFi"/>
+<meta property="og:description" content="The ultimate TRON DeFi experience. Swap TRC20 tokens, stake STRX, earn daily rewards. Non-custodial, audited, lightning-fast."/>
+<meta property="og:url" content="https://strx-swap.vercel.app/"/>
+<meta property="og:site_name" content="STRX-Swap"/>
+<meta property="og:image" content="https://strx-swap.vercel.app/og.png"/>
+<meta property="og:locale" content="en_US"/>
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="STRX-Swap – TRON's Premier DEX & Staking Protocol"/>
+<meta name="twitter:description" content="Swap TRC20 tokens & stake STRX for daily rewards. The smartest DeFi protocol on TRON."/>
+<meta name="twitter:image" content="https://strx-swap.vercel.app/og.png"/>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"STRX-Swap","applicationCategory":"FinanceApplication","operatingSystem":"Web","url":"https://strx-swap.vercel.app/","description":"STRX-Swap is a TRON-native DEX aggregator and staking protocol enabling instant TRC20 token swaps and daily staking rewards.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is STRX-Swap?","acceptedAnswer":{"@type":"Answer","text":"STRX-Swap is a TRON-native decentralized exchange aggregator and staking protocol that enables instant TRC20 token swaps with best-rate routing and daily STRX staking rewards."}},{"@type":"Question","name":"How do I stake STRX tokens?","acceptedAnswer":{"@type":"Answer","text":"Connect your TronLink wallet, navigate to the Staking widget, enter the amount of STRX to stake, and confirm the transaction. Rewards accrue every block and can be claimed at any time."}}]}
+</script>
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300ff88'/%3E%3Cstop offset='1' stop-color='%237b2fff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%230a0518'/%3E%3Cpolygon points='32,8 52,20 52,44 32,56 12,44 12,20' stroke='url(%23g)' stroke-width='3' fill='none'/%3E%3Ctext x='32' y='38' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='18' fill='url(%23g)'%3ES%3C/text%3E%3C/svg%3E"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+  --bg:       #060412;
+  --bg2:      #0c0920;
+  --bg3:      #110e2a;
+  --bg4:      #160d2e;
+  --green:    #00ff88;
+  --green2:   #00cc6a;
+  --purple:   #7b2fff;
+  --purple2:  #5b1fd4;
+  --pink:     #ff2d78;
+  --gold:     #ffd166;
+  --cyan:     #00d4ff;
+  --text:     #e8e4ff;
+  --muted:    #6b6490;
+  --border:   rgba(123,47,255,.18);
+  --border2:  rgba(0,255,136,.12);
+  --glow-g:   0 0 40px rgba(0,255,136,.2), 0 0 80px rgba(0,255,136,.08);
+  --glow-p:   0 0 40px rgba(123,47,255,.25), 0 0 80px rgba(123,47,255,.1);
+  --fh:       'Syne', sans-serif;
+  --fm:       'Space Mono', monospace;
+  --fb:       'Outfit', sans-serif;
+  --r:        16px;
+}
+
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--fb);overflow-x:hidden;line-height:1.65;cursor:default}
+a{color:inherit;text-decoration:none}
+
+/* ── BG EFFECTS ── */
+.bg-orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(120px);animation:orb-drift 18s ease-in-out infinite}
+.orb1{width:600px;height:600px;background:rgba(123,47,255,.12);top:-200px;left:-150px;animation-delay:0s}
+.orb2{width:500px;height:500px;background:rgba(0,255,136,.08);bottom:-100px;right:-100px;animation-delay:-7s}
+.orb3{width:400px;height:400px;background:rgba(255,45,120,.06);top:50%;left:50%;transform:translate(-50%,-50%);animation-delay:-12s}
+
+.bg-grid{
+  position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(123,47,255,.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(123,47,255,.04) 1px, transparent 1px),
+    linear-gradient(rgba(0,255,136,.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,136,.02) 1px, transparent 1px);
+  background-size:60px 60px, 60px 60px, 12px 12px, 12px 12px;
+}
+
+/* hexagon pattern overlay */
+.bg-hex{
+  position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.03;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50V17L28 1l28 16v33z' fill='none' stroke='%2300ff88' stroke-width='1'/%3E%3Cpath d='M28 100L0 84V51l28-16 28 16v33z' fill='none' stroke='%2300ff88' stroke-width='1'/%3E%3C/svg%3E");
+  background-size:56px 100px;
+}
+
+/* CUSTOM CURSOR */
+.cursor{position:fixed;width:10px;height:10px;border-radius:50%;background:var(--green);pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:transform .1s;mix-blend-mode:screen}
+.cursor-ring{position:fixed;width:36px;height:36px;border-radius:50%;border:1px solid rgba(0,255,136,.4);pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:all .2s ease;mix-blend-mode:screen}
+
+/* ── LAYOUT ── */
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+section{position:relative;z-index:1}
+
+/* ── HEADER ── */
+header{
+  position:sticky;top:0;z-index:500;
+  backdrop-filter:blur(30px) saturate(200%);
+  background:rgba(6,4,18,.85);
+  border-bottom:1px solid var(--border);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;height:72px}
+
+.logo{display:flex;align-items:center;gap:12px;font-family:var(--fh);font-weight:800;font-size:1.3rem;letter-spacing:-.03em}
+.logo-hex{
+  width:40px;height:40px;
+  background:linear-gradient(135deg,var(--green),var(--purple));
+  clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--fh);font-weight:900;font-size:.95rem;color:#000;
+  animation:hex-glow 3s ease-in-out infinite;
+}
+.logo span.s{background:linear-gradient(90deg,var(--green),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.logo span.x{color:var(--text)}
+
+nav{display:flex;align-items:center;gap:2px}
+nav a{
+  font-family:var(--fm);font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--muted);padding:8px 14px;border-radius:10px;
+  transition:color .2s,background .2s;position:relative;
+}
+nav a:hover{color:var(--green);background:rgba(0,255,136,.06)}
+nav a::after{content:'';position:absolute;bottom:4px;left:50%;transform:translateX(-50%);width:0;height:1px;background:var(--green);transition:width .2s}
+nav a:hover::after{width:60%}
+
+.btn-connect{
+  font-family:var(--fh);font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;
+  padding:10px 22px;border-radius:12px;border:1px solid var(--green);cursor:pointer;
+  background:rgba(0,255,136,.1);color:var(--green);
+  box-shadow:0 0 20px rgba(0,255,136,.15);
+  transition:all .2s;position:relative;overflow:hidden;
+}
+.btn-connect::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--green),var(--purple));opacity:0;transition:opacity .2s}
+.btn-connect:hover::before{opacity:1}
+.btn-connect:hover{color:#000;border-color:transparent;box-shadow:var(--glow-g)}
+.btn-connect span{position:relative;z-index:1}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:flex;align-items:center;padding:130px 0 80px}
+.hero-inner{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--fm);font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;
+  padding:7px 16px;border-radius:100px;margin-bottom:28px;
+  background:linear-gradient(90deg,rgba(0,255,136,.08),rgba(123,47,255,.08));
+  border:1px solid rgba(0,255,136,.2);color:var(--green);
+}
+.tag-pulse{width:7px;height:7px;border-radius:50%;background:var(--green);animation:pulse-dot 2s infinite;flex-shrink:0}
+
+.hero h1{
+  font-family:var(--fh);font-weight:800;
+  font-size:clamp(2.8rem,5.5vw,4.5rem);
+  line-height:1.0;letter-spacing:-.04em;margin-bottom:22px;
+}
+.h-green{color:var(--green)}
+.h-purple{color:var(--purple)}
+.h-grad{background:linear-gradient(90deg,var(--green) 0%,var(--cyan) 50%,var(--purple) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+
+.hero p{font-size:1.02rem;color:var(--muted);max-width:460px;line-height:1.8;margin-bottom:36px}
+
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:48px}
+.btn-main{
+  font-family:var(--fh);font-weight:700;font-size:.88rem;letter-spacing:.05em;text-transform:uppercase;
+  padding:14px 32px;border-radius:14px;border:none;cursor:pointer;position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--green),var(--purple));
+  color:#000;box-shadow:var(--glow-g);transition:transform .2s,box-shadow .2s;
+}
+.btn-main:hover{transform:translateY(-3px);box-shadow:0 8px 40px rgba(0,255,136,.4),0 0 80px rgba(123,47,255,.2)}
+.btn-outline{
+  font-family:var(--fh);font-weight:600;font-size:.88rem;letter-spacing:.05em;text-transform:uppercase;
+  padding:13px 28px;border-radius:14px;border:1px solid var(--border);
+  background:transparent;color:var(--text);cursor:pointer;
+  transition:all .2s;
+}
+.btn-outline:hover{border-color:rgba(0,255,136,.4);color:var(--green);background:rgba(0,255,136,.05)}
+
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat-card{
+  background:var(--bg2);border:1px solid var(--border);border-radius:14px;
+  padding:16px 14px;position:relative;overflow:hidden;
+  transition:border-color .3s,transform .3s;
+}
+.stat-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--green),var(--purple));transform:scaleX(0);transition:transform .3s;transform-origin:left}
+.stat-card:hover{border-color:rgba(0,255,136,.3);transform:translateY(-2px)}
+.stat-card:hover::after{transform:scaleX(1)}
+.stat-n{font-family:var(--fh);font-weight:800;font-size:1.45rem;letter-spacing:-.03em;color:var(--green)}
+.stat-l{font-family:var(--fm);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+
+/* ── SWAP CARD ── */
+.swap-panel{
+  background:var(--bg2);
+  border:1px solid var(--border);
+  border-radius:28px;padding:30px;
+  box-shadow:var(--glow-p);
+  position:relative;overflow:hidden;
+  animation:float-card 7s ease-in-out infinite;
+}
+.swap-panel::before{
+  content:'';position:absolute;inset:-1px;border-radius:29px;z-index:-1;
+  background:linear-gradient(135deg,rgba(0,255,136,.15),rgba(123,47,255,.12),transparent 55%);
+}
+.swap-panel::after{
+  content:'';position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--green),var(--purple),transparent);
+}
+
+.sp-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.sp-title{font-family:var(--fh);font-weight:800;font-size:1.1rem;letter-spacing:-.02em}
+.sp-badge{
+  font-family:var(--fm);font-size:.6rem;letter-spacing:.09em;text-transform:uppercase;
+  padding:5px 12px;border-radius:100px;
+  background:rgba(0,255,136,.1);border:1px solid rgba(0,255,136,.25);color:var(--green);
+}
+
+.token-box{
+  background:var(--bg3);border:1px solid var(--border);border-radius:16px;
+  padding:18px;margin-bottom:8px;transition:border-color .2s;
+}
+.token-box:hover{border-color:rgba(0,255,136,.25)}
+.tb-label{font-family:var(--fm);font-size:.6rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.tb-row{display:flex;align-items:center;gap:12px}
+
+.tok-pick{
+  display:flex;align-items:center;gap:10px;
+  background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:12px;
+  padding:10px 14px;cursor:pointer;min-width:145px;flex-shrink:0;
+  transition:border-color .2s,background .2s;
+}
+.tok-pick:hover{border-color:rgba(0,255,136,.3);background:rgba(0,255,136,.05)}
+.tok-icon{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700;flex-shrink:0}
+.tok-sym{font-family:var(--fh);font-weight:700;font-size:.88rem}
+.tok-net{font-family:var(--fm);font-size:.58rem;color:var(--muted)}
+.tok-arr{margin-left:auto;color:var(--muted);font-size:.65rem}
+
+.tok-inp{
+  background:transparent;border:none;outline:none;
+  font-family:var(--fh);font-weight:800;font-size:1.7rem;
+  color:var(--text);text-align:right;width:100%;letter-spacing:-.03em;
+}
+
+.tb-foot{display:flex;justify-content:space-between;margin-top:8px;font-family:var(--fm);font-size:.65rem;color:var(--muted)}
+.tb-bal{cursor:pointer;transition:color .2s}.tb-bal:hover{color:var(--green)}
+
+/* SWITCH BTN */
+.sw-row{display:flex;justify-content:center;padding:2px 0;position:relative;z-index:2}
+.sw-btn{
+  width:40px;height:40px;border-radius:12px;
+  background:linear-gradient(135deg,var(--green),var(--purple));
+  border:3px solid var(--bg2);cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 0 20px rgba(0,255,136,.3);
+  transition:transform .4s cubic-bezier(.68,-.55,.265,1.55),box-shadow .2s;
+}
+.sw-btn:hover{transform:rotate(180deg) scale(1.1);box-shadow:var(--glow-g)}
+
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:10px 0}
+.info-item{
+  display:flex;justify-content:space-between;align-items:center;
+  background:rgba(0,0,0,.2);border-radius:10px;padding:7px 12px;
+  font-family:var(--fm);font-size:.67rem;color:var(--muted);
+}
+.info-item .val{color:var(--green);font-weight:700}
+.info-item .good{color:#4ade80}
+
+.slip-wrap{margin:14px 0}
+.slip-lbl{font-family:var(--fm);font-size:.6rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.slip-row{display:flex;gap:6px}
+.slip-opt{
+  font-family:var(--fm);font-size:.66rem;padding:6px 14px;
+  border-radius:8px;border:1px solid var(--border);
+  background:transparent;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.slip-opt.on,.slip-opt:hover{background:rgba(0,255,136,.1);border-color:rgba(0,255,136,.4);color:var(--green)}
+
+.btn-swap{
+  width:100%;padding:16px;border-radius:16px;border:none;cursor:pointer;
+  font-family:var(--fh);font-weight:800;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase;
+  background:linear-gradient(135deg,var(--green),var(--cyan),var(--purple));
+  color:#000;background-size:200%;
+  box-shadow:0 4px 30px rgba(0,255,136,.3);
+  transition:transform .2s,box-shadow .2s,background-position .4s;
+  margin-top:8px;
+}
+.btn-swap:hover{transform:translateY(-2px);box-shadow:var(--glow-g);background-position:right}
+
+.sp-guarantees{display:flex;justify-content:center;gap:20px;margin-top:14px;flex-wrap:wrap}
+.sp-g{font-family:var(--fm);font-size:.6rem;color:var(--muted);display:flex;align-items:center;gap:5px}
+.sp-g::before{content:'◆';color:var(--green);font-size:.5rem}
+
+/* ── TABS (Swap/Stake) ── */
+.panel-tabs{display:flex;background:var(--bg3);border-radius:14px;padding:4px;margin-bottom:22px;border:1px solid var(--border)}
+.p-tab{
+  flex:1;padding:9px;border-radius:10px;border:none;cursor:pointer;
+  font-family:var(--fh);font-weight:700;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;
+  background:transparent;color:var(--muted);transition:all .25s;
+}
+.p-tab.active{background:linear-gradient(135deg,var(--green),var(--purple));color:#000;box-shadow:0 2px 14px rgba(0,255,136,.3)}
+
+/* ── STAKING PANEL ── */
+.stake-panel{display:none}
+.stake-panel.visible{display:block}
+.swap-content.visible{display:block}
+.swap-content{display:none}
+
+.stake-box{
+  background:var(--bg3);border:1px solid var(--border);border-radius:16px;
+  padding:20px;margin-bottom:12px;
+}
+.stake-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.stake-title{font-family:var(--fh);font-weight:700;font-size:1rem}
+.apy-badge{
+  font-family:var(--fh);font-weight:800;font-size:.85rem;
+  background:linear-gradient(90deg,var(--green),var(--cyan));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+}
+
+.stake-input-wrap{
+  background:rgba(0,0,0,.25);border:1px solid var(--border);border-radius:12px;
+  padding:14px 16px;display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;
+}
+.stake-inp{
+  background:transparent;border:none;outline:none;
+  font-family:var(--fh);font-weight:800;font-size:1.5rem;color:var(--text);width:100%;
+}
+.max-btn{
+  font-family:var(--fm);font-size:.65rem;padding:5px 12px;border-radius:7px;
+  background:rgba(0,255,136,.1);border:1px solid rgba(0,255,136,.3);color:var(--green);cursor:pointer;
+  flex-shrink:0;transition:all .2s;
+}
+.max-btn:hover{background:rgba(0,255,136,.2)}
+
+.stake-info{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+.si-item{background:rgba(0,0,0,.2);border-radius:10px;padding:10px 12px}
+.si-label{font-family:var(--fm);font-size:.58rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.si-val{font-family:var(--fh);font-weight:700;font-size:.92rem;color:var(--green)}
+
+.btn-stake{
+  width:100%;padding:14px;border-radius:14px;border:none;cursor:pointer;
+  font-family:var(--fh);font-weight:800;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;
+  background:linear-gradient(135deg,var(--purple),var(--pink));color:#fff;
+  box-shadow:0 4px 24px rgba(123,47,255,.35);transition:transform .2s,box-shadow .2s;
+}
+.btn-stake:hover{transform:translateY(-2px);box-shadow:var(--glow-p)}
+
+.rewards-box{
+  background:linear-gradient(135deg,rgba(0,255,136,.07),rgba(123,47,255,.07));
+  border:1px solid rgba(0,255,136,.15);border-radius:16px;padding:18px;
+}
+.rewards-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.rewards-title{font-family:var(--fh);font-weight:700;font-size:.92rem}
+.claim-btn{
+  font-family:var(--fh);font-weight:700;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;
+  padding:7px 16px;border-radius:9px;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--green),var(--cyan));color:#000;
+  box-shadow:0 2px 12px rgba(0,255,136,.3);transition:all .2s;
+}
+.claim-btn:hover{transform:translateY(-1px);box-shadow:var(--glow-g)}
+
+.reward-nums{display:flex;gap:20px}
+.rn-item .rn-n{font-family:var(--fh);font-weight:800;font-size:1.6rem;letter-spacing:-.03em;color:var(--green);animation:counter-tick .8s ease both}
+.rn-item .rn-l{font-family:var(--fm);font-size:.6rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-top:2px}
+
+/* ── TICKER ── */
+.ticker-bar{border-top:1px solid var(--border);border-bottom:1px solid var(--border2);background:rgba(12,9,32,.95);overflow:hidden;padding:11px 0}
+.ticker-track{display:flex;gap:56px;width:max-content;animation:run-ticker 35s linear infinite}
+.ti{display:flex;align-items:center;gap:8px;font-family:var(--fm);font-size:.72rem;color:var(--muted);white-space:nowrap}
+.ti .dot{width:5px;height:5px;border-radius:50%;background:var(--green);flex-shrink:0}
+.ti .v{color:var(--green)}
+.ti .up{color:#4ade80}
+.ti .dn{color:#f87171}
+
+/* ── SECTIONS ── */
+.sec{padding:100px 0}
+.sec-tag{font-family:var(--fm);font-size:.67rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.sec-tag::before{content:'';width:24px;height:1px;background:var(--green)}
+.sec-h{font-family:var(--fh);font-weight:800;font-size:clamp(2rem,4vw,3rem);line-height:1.05;letter-spacing:-.04em;margin-bottom:16px}
+.sec-sub{font-size:.97rem;color:var(--muted);max-width:560px;line-height:1.8}
+.sec-center{text-align:center}
+.sec-center .sec-sub{margin:0 auto}
+.sec-center .sec-tag{justify-content:center}
+.sec-center .sec-tag::before{display:none}
+
+/* ── FEATURES HEXGRID ── */
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.feat-card{
+  background:var(--bg2);border:1px solid var(--border);border-radius:20px;
+  padding:30px 26px;position:relative;overflow:hidden;
+  transition:transform .3s,border-color .3s,box-shadow .3s;
+}
+.feat-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--green),transparent);
+  transform:scaleX(0);transition:transform .4s;
+}
+.feat-card:hover{transform:translateY(-6px);border-color:rgba(0,255,136,.25);box-shadow:0 20px 60px rgba(0,0,0,.4),0 0 30px rgba(0,255,136,.07)}
+.feat-card:hover::before{transform:scaleX(1)}
+.feat-num{
+  font-family:var(--fm);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--green);opacity:.5;margin-bottom:14px;
+}
+.feat-icon{
+  width:52px;height:52px;border-radius:14px;
+  background:linear-gradient(135deg,rgba(0,255,136,.1),rgba(123,47,255,.1));
+  border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:18px;
+}
+.feat-card h3{font-family:var(--fh);font-weight:700;font-size:1.05rem;margin-bottom:10px;letter-spacing:-.01em}
+.feat-card p{font-size:.87rem;color:var(--muted);line-height:1.72}
+
+/* ── STAKING SECTION ── */
+.stake-section{padding:100px 0;background:linear-gradient(180deg,transparent,rgba(123,47,255,.04),transparent)}
+.stake-inner{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.stake-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.s-card{
+  background:var(--bg2);border:1px solid var(--border);border-radius:18px;
+  padding:22px 20px;position:relative;overflow:hidden;
+  transition:transform .3s,border-color .3s;
+}
+.s-card:hover{transform:translateY(-4px);border-color:rgba(0,255,136,.25)}
+.s-card.featured{
+  grid-column:span 2;
+  border-color:rgba(0,255,136,.2);
+  background:linear-gradient(135deg,rgba(0,255,136,.06),rgba(123,47,255,.06));
+}
+.s-card-icon{font-size:1.6rem;margin-bottom:12px}
+.s-card h4{font-family:var(--fh);font-weight:700;font-size:.95rem;margin-bottom:6px}
+.s-card p{font-size:.83rem;color:var(--muted);line-height:1.65}
+.s-card .s-val{font-family:var(--fh);font-weight:800;font-size:1.8rem;letter-spacing:-.03em;margin-top:8px}
+.s-card .s-val.green{color:var(--green)}
+.s-card .s-val.gold{color:var(--gold)}
+
+/* ── TOP PAIRS ── */
+.pairs-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:52px}
+.pair-row{
+  background:var(--bg2);border:1px solid var(--border);border-radius:16px;
+  padding:18px 22px;display:flex;align-items:center;justify-content:space-between;
+  transition:border-color .2s,transform .2s;
+}
+.pair-row:hover{border-color:rgba(0,255,136,.25);transform:translateX(6px)}
+.pair-left{display:flex;align-items:center;gap:14px}
+.pair-icons{display:flex}
+.pi{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700}
+.pi:nth-child(2){margin-left:-9px;border:2px solid var(--bg2)}
+.pair-name{font-family:var(--fh);font-weight:700;font-size:.92rem}
+.pair-net{font-family:var(--fm);font-size:.6rem;color:var(--muted)}
+.pair-vol{font-family:var(--fm);font-size:.75rem;color:var(--green)}
+.pair-apr{font-family:var(--fm);font-size:.65rem;color:var(--gold);margin-top:2px;text-align:right}
+
+/* ── ROADMAP ── */
+.road-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:60px;position:relative}
+.road-grid::before{content:'';position:absolute;top:28px;left:10%;right:10%;height:1px;background:linear-gradient(90deg,var(--green),var(--purple));z-index:0}
+.road-item{text-align:center;padding:0 10px;position:relative;z-index:1}
+.road-dot{
+  width:56px;height:56px;border-radius:50%;margin:0 auto 20px;
+  display:flex;align-items:center;justify-content:center;font-size:1.2rem;
+  position:relative;
+}
+.road-dot.done{background:linear-gradient(135deg,var(--green),var(--cyan));box-shadow:0 0 24px rgba(0,255,136,.4)}
+.road-dot.active{background:linear-gradient(135deg,var(--purple),var(--pink));box-shadow:0 0 24px rgba(123,47,255,.4);animation:pulse-ring 2s infinite}
+.road-dot.soon{background:var(--bg3);border:1px solid var(--border)}
+.road-q{font-family:var(--fm);font-size:.65rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.road-item h4{font-family:var(--fh);font-weight:700;font-size:.9rem;margin-bottom:6px}
+.road-item p{font-size:.8rem;color:var(--muted);line-height:1.6}
+
+/* ── CTA ── */
+.cta-sec{padding:80px 0}
+.cta-box{
+  position:relative;overflow:hidden;border-radius:30px;
+  padding:72px 64px;
+  background:linear-gradient(135deg,rgba(0,255,136,.06),rgba(123,47,255,.08),rgba(255,45,120,.04));
+  border:1px solid rgba(0,255,136,.15);
+}
+.cta-box::before{
+  content:'';position:absolute;width:500px;height:500px;border-radius:50%;
+  background:radial-gradient(circle,rgba(0,255,136,.12) 0%,transparent 60%);
+  right:-150px;top:-150px;pointer-events:none;
+}
+.cta-box::after{
+  content:'';position:absolute;width:400px;height:400px;border-radius:50%;
+  background:radial-gradient(circle,rgba(123,47,255,.1) 0%,transparent 60%);
+  left:-100px;bottom:-100px;pointer-events:none;
+}
+.cta-inner-row{display:flex;align-items:center;justify-content:space-between;gap:48px;position:relative;z-index:1}
+.cta-h{font-family:var(--fh);font-weight:800;font-size:2.3rem;line-height:1.05;letter-spacing:-.04em;margin-bottom:14px}
+.cta-p{color:var(--muted);max-width:400px;font-size:.95rem;line-height:1.75}
+.cta-actions{display:flex;flex-direction:column;gap:12px;align-items:center;flex-shrink:0}
+.cta-note{font-family:var(--fm);font-size:.62rem;color:var(--muted);text-align:center}
+
+/* ── FAQ ── */
+.faq-sec{padding:110px 0}
+.faq-wrap{max-width:860px;margin:56px auto 0}
+.faq-item{border:1px solid var(--border);border-radius:var(--r);margin-bottom:10px;overflow:hidden;transition:border-color .3s}
+.faq-item.open{border-color:rgba(0,255,136,.28)}
+.faq-q{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:20px 26px;cursor:pointer;background:var(--bg2);
+  font-family:var(--fh);font-weight:600;font-size:.95rem;letter-spacing:-.01em;
+  transition:background .2s;
+}
+.faq-q:hover{background:rgba(0,255,136,.03)}
+.faq-ic{
+  width:28px;height:28px;border-radius:8px;border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  font-size:1rem;color:var(--green);transition:transform .3s,border-color .3s,background .3s;
+}
+.faq-item.open .faq-ic{transform:rotate(45deg);border-color:var(--green);background:rgba(0,255,136,.1)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease;background:var(--bg3)}
+.faq-a-inner{padding:18px 26px 24px;color:var(--muted);font-size:.91rem;line-height:1.8}
+.faq-item.open .faq-a{max-height:400px}
+
+/* ── FOOTER ── */
+footer{background:var(--bg2);border-top:1px solid var(--border);padding:64px 0 32px}
+.ft-grid{display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr;gap:52px;margin-bottom:52px}
+.ft-brand p{font-size:.86rem;color:var(--muted);margin-top:16px;max-width:280px;line-height:1.72}
+.ft-col h5{font-family:var(--fh);font-weight:700;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;margin-bottom:18px;color:var(--text)}
+.ft-col a{display:block;font-size:.84rem;color:var(--muted);margin-bottom:11px;transition:color .2s}
+.ft-col a:hover{color:var(--green)}
+.ft-bottom{border-top:1px solid var(--border);padding-top:28px;display:flex;justify-content:space-between;align-items:center;font-family:var(--fm);font-size:.68rem;color:var(--muted)}
+.ft-bottom a:hover{color:var(--green)}
+.ft-socials{display:flex;gap:10px}
+.ft-social{
+  width:34px;height:34px;border-radius:9px;border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;font-size:.8rem;
+  transition:border-color .2s,background .2s;
+}
+.ft-social:hover{border-color:rgba(0,255,136,.4);background:rgba(0,255,136,.07)}
+
+/* ── ANIMATIONS ── */
+@keyframes orb-drift{0%,100%{transform:scale(1) translate(0,0)}33%{transform:scale(1.1) translate(30px,-20px)}66%{transform:scale(.95) translate(-15px,25px)}}
+@keyframes hex-glow{0%,100%{box-shadow:0 0 20px rgba(0,255,136,.4)}50%{box-shadow:0 0 40px rgba(123,47,255,.6)}}
+@keyframes float-card{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+@keyframes pulse-dot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.6)}}
+@keyframes pulse-ring{0%,100%{box-shadow:0 0 0 0 rgba(123,47,255,.5)}70%{box-shadow:0 0 0 12px rgba(123,47,255,0)}}
+@keyframes run-ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes fade-up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes counter-tick{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1020px){
+  .hero-inner,.stake-inner{grid-template-columns:1fr}
+  .swap-panel{max-width:500px}
+  .feat-grid{grid-template-columns:1fr 1fr}
+  .ft-grid{grid-template-columns:1fr 1fr}
+  .road-grid{grid-template-columns:1fr 1fr;gap:32px}
+  .road-grid::before{display:none}
+  .cta-inner-row{flex-direction:column;text-align:center}
+  .cta-p{margin:0 auto}
+}
+@media(max-width:660px){
+  .feat-grid,.pairs-grid,.stake-cards{grid-template-columns:1fr}
+  .s-card.featured{grid-column:span 1}
+  nav{display:none}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- Cursor -->
+<div class="cursor" id="cur"></div>
+<div class="cursor-ring" id="cur-ring"></div>
+
+<!-- BG -->
+<div class="bg-orbs" aria-hidden="true">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+</div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-hex" aria-hidden="true"></div>
+
+<!-- ═══ HEADER ═══ -->
+<header>
+  <div class="wrap">
+    <div class="nav-row">
+      <a href="/" class="logo" aria-label="STRX-Swap">
+        <div class="logo-hex" aria-hidden="true">S</div>
+        <span class="s">STRX</span><span class="x">-Swap</span>
+      </a>
+      <nav role="navigation" aria-label="Main navigation">
+        <a href="#swap">Swap</a>
+        <a href="#staking">Staking</a>
+        <a href="#pairs">Pairs</a>
+        <a href="#features">Protocol</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button class="btn-connect" aria-label="Connect Wallet"><span>Connect Wallet</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<main>
+<section class="hero" id="swap" aria-labelledby="hero-h1">
+  <div class="wrap">
+    <div class="hero-inner">
+
+      <!-- Left -->
+      <div>
+        <div class="hero-tag"><span class="tag-pulse"></span>STRX-Swap Protocol — Live on TRON</div>
+        <h1 id="hero-h1">
+          The Future of<br/>
+          <span class="h-grad">TRON DeFi</span><br/>
+          Is <span class="h-green">Here</span>
+        </h1>
+        <p>STRX-Swap is TRON's most intelligent DEX protocol. Swap any TRC20 token at the best rate, stake STRX to earn daily on-chain rewards, and access the deepest liquidity on TRON — all in one unified interface.</p>
+        <div class="hero-btns">
+          <button class="btn-main" aria-label="Launch App">⚡ Launch App</button>
+          <button class="btn-outline" aria-label="View Documentation">Read Docs</button>
+        </div>
+        <div class="hero-stats" role="list" aria-label="STRX-Swap statistics">
+          <div class="stat-card reveal" role="listitem"><div class="stat-n">$2.8B+</div><div class="stat-l">Total Volume</div></div>
+          <div class="stat-card reveal" role="listitem"><div class="stat-n">148%</div><div class="stat-l">Max APY</div></div>
+          <div class="stat-card reveal" role="listitem"><div class="stat-n">340+</div><div class="stat-l">TRC20 Pairs</div></div>
+          <div class="stat-card reveal" role="listitem"><div class="stat-n">$0.004</div><div class="stat-l">Avg Fee</div></div>
+        </div>
+      </div>
+
+      <!-- Right — Unified Swap/Stake Panel -->
+      <div class="swap-panel" aria-label="STRX-Swap & Staking Interface">
+        <!-- Tabs -->
+        <div class="panel-tabs" role="tablist">
+          <button class="p-tab active" role="tab" aria-selected="true" data-tab="swap">⚡ Swap</button>
+          <button class="p-tab" role="tab" aria-selected="false" data-tab="stake">◆ Stake & Earn</button>
+        </div>
+
+        <!-- SWAP CONTENT -->
+        <div class="swap-content visible" id="swap-content">
+          <div class="sp-header">
+            <span class="sp-title">Swap Tokens</span>
+            <span class="sp-badge">Best Rate ✓</span>
+          </div>
+
+          <!-- From -->
+          <div class="token-box">
+            <div class="tb-label">You Pay</div>
+            <div class="tb-row">
+              <div class="tok-pick" role="button" tabindex="0" aria-label="Select token to sell">
+                <div class="tok-icon" style="background:#26a17b">₮</div>
+                <div><div class="tok-sym">USDT</div><div class="tok-net">TRC-20</div></div>
+                <span class="tok-arr">▾</span>
+              </div>
+              <input class="tok-inp" type="text" value="500" aria-label="Amount to swap" inputmode="decimal"/>
+            </div>
+            <div class="tb-foot">
+              <span>≈ $500.00</span>
+              <span class="tb-bal">Bal: 1,250 USDT</span>
+            </div>
+          </div>
+
+          <!-- Switch -->
+          <div class="sw-row">
+            <button class="sw-btn" aria-label="Reverse swap direction">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 014-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 01-4 4H3"/></svg>
+            </button>
+          </div>
+
+          <!-- To -->
+          <div class="token-box">
+            <div class="tb-label">You Receive</div>
+            <div class="tb-row">
+              <div class="tok-pick" role="button" tabindex="0" aria-label="Select token to receive">
+                <div class="tok-icon" style="background:linear-gradient(135deg,#7b2fff,#00ff88);color:#000;font-family:var(--fh);font-weight:900">S</div>
+                <div><div class="tok-sym">STRX</div><div class="tok-net">TRC-20</div></div>
+                <span class="tok-arr">▾</span>
+              </div>
+              <input class="tok-inp" type="text" value="24,150.00" aria-label="Amount to receive" readonly/>
+            </div>
+            <div class="tb-foot">
+              <span>≈ $499.21</span>
+              <span style="color:var(--green);font-size:.62rem">Best route ✓</span>
+            </div>
+          </div>
+
+          <!-- Info -->
+          <div class="info-grid">
+            <div class="info-item"><span>Rate</span><span class="val" id="live-rate">1 USDT = 48.3 STRX</span></div>
+            <div class="info-item"><span>Impact</span><span class="good">&lt;0.01%</span></div>
+            <div class="info-item"><span>Route</span><span class="val">SunSwap V2</span></div>
+            <div class="info-item"><span>Fee</span><span class="val">~$0.004</span></div>
+          </div>
+
+          <!-- Slippage -->
+          <div class="slip-wrap">
+            <div class="slip-lbl">Slippage Tolerance</div>
+            <div class="slip-row" role="group" aria-label="Slippage options">
+              <button class="slip-opt" aria-pressed="false">0.1%</button>
+              <button class="slip-opt on" aria-pressed="true">0.5%</button>
+              <button class="slip-opt" aria-pressed="false">1.0%</button>
+              <button class="slip-opt" aria-pressed="false">Auto</button>
+            </div>
+          </div>
+
+          <button class="btn-swap" aria-label="Execute swap">⚡ SWAP NOW</button>
+
+          <div class="sp-guarantees">
+            <span class="sp-g">MEV Protected</span>
+            <span class="sp-g">Non-Custodial</span>
+            <span class="sp-g">No KYC</span>
+            <span class="sp-g">Audited</span>
+          </div>
+        </div>
+
+        <!-- STAKE CONTENT -->
+        <div class="stake-panel" id="stake-content">
+          <!-- Stake input -->
+          <div class="stake-box">
+            <div class="stake-row">
+              <span class="stake-title">Stake STRX</span>
+              <span class="apy-badge">Up to 148% APY</span>
+            </div>
+            <div class="stake-input-wrap">
+              <div>
+                <div style="font-family:var(--fm);font-size:.6rem;color:var(--muted);margin-bottom:4px;letter-spacing:.06em;text-transform:uppercase">STRX Amount</div>
+                <input class="stake-inp" type="text" value="10,000" aria-label="STRX amount to stake" inputmode="decimal"/>
+              </div>
+              <button class="max-btn">MAX</button>
+            </div>
+            <div class="stake-info">
+              <div class="si-item"><div class="si-label">Est. Daily Reward</div><div class="si-val">+40.55 STRX</div></div>
+              <div class="si-item"><div class="si-label">Est. Monthly</div><div class="si-val">+1,216 STRX</div></div>
+              <div class="si-item"><div class="si-label">Lock Period</div><div class="si-val">Flexible</div></div>
+              <div class="si-item"><div class="si-label">Pool Share</div><div class="si-val">0.0084%</div></div>
+            </div>
+            <button class="btn-stake" aria-label="Stake STRX tokens">◆ STAKE STRX</button>
+          </div>
+
+          <!-- Rewards -->
+          <div class="rewards-box">
+            <div class="rewards-header">
+              <span class="rewards-title">Your Accrued Rewards</span>
+              <button class="claim-btn" aria-label="Claim STRX rewards">Claim All</button>
+            </div>
+            <div class="reward-nums">
+              <div class="rn-item">
+                <div class="rn-n" id="reward-counter">1,847.32</div>
+                <div class="rn-l">STRX Earned</div>
+              </div>
+              <div class="rn-item">
+                <div class="rn-n" style="color:var(--gold)">$38.24</div>
+                <div class="rn-l">USD Value</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TICKER ═══ -->
+<div class="ticker-bar" aria-hidden="true">
+  <div class="ticker-track">
+    <div class="ti"><span class="dot"></span>STRX <span class="v">$0.0207</span><span class="up">+5.8%</span></div>
+    <div class="ti"><span class="dot"></span>USDT TRC20 <span class="v">$1.0001</span><span class="up">+0.01%</span></div>
+    <div class="ti"><span class="dot"></span>STRX Staked <span class="v">119.4M</span></div>
+    <div class="ti"><span class="dot"></span>Daily Rewards <span class="v">284K STRX</span></div>
+    <div class="ti"><span class="dot"></span>BTT <span class="v">$0.0000013</span><span class="up">+4.2%</span></div>
+    <div class="ti"><span class="dot"></span>JST <span class="v">$0.0289</span><span class="dn">-0.6%</span></div>
+    <div class="ti"><span class="dot"></span>WIN <span class="v">$0.0000812</span><span class="up">+1.9%</span></div>
+    <div class="ti"><span class="dot"></span>Active Stakers <span class="v">42,180</span></div>
+    <div class="ti"><span class="dot"></span>24h Swap Volume <span class="v">$48M</span></div>
+    <div class="ti"><span class="dot"></span>TVL <span class="v">$284M</span></div>
+    <div class="ti"><span class="dot"></span>SUN <span class="v">$0.0148</span><span class="up">+3.1%</span></div>
+    <div class="ti"><span class="dot"></span>USDJ <span class="v">$0.9998</span><span class="dn">-0.02%</span></div>
+    <!-- dup -->
+    <div class="ti"><span class="dot"></span>STRX <span class="v">$0.0207</span><span class="up">+5.8%</span></div>
+    <div class="ti"><span class="dot"></span>USDT TRC20 <span class="v">$1.0001</span><span class="up">+0.01%</span></div>
+    <div class="ti"><span class="dot"></span>STRX Staked <span class="v">119.4M</span></div>
+    <div class="ti"><span class="dot"></span>Daily Rewards <span class="v">284K STRX</span></div>
+    <div class="ti"><span class="dot"></span>BTT <span class="v">$0.0000013</span><span class="up">+4.2%</span></div>
+    <div class="ti"><span class="dot"></span>JST <span class="v">$0.0289</span><span class="dn">-0.6%</span></div>
+    <div class="ti"><span class="dot"></span>WIN <span class="v">$0.0000812</span><span class="up">+1.9%</span></div>
+    <div class="ti"><span class="dot"></span>Active Stakers <span class="v">42,180</span></div>
+    <div class="ti"><span class="dot"></span>24h Swap Volume <span class="v">$48M</span></div>
+    <div class="ti"><span class="dot"></span>TVL <span class="v">$284M</span></div>
+    <div class="ti"><span class="dot"></span>SUN <span class="v">$0.0148</span><span class="up">+3.1%</span></div>
+    <div class="ti"><span class="dot"></span>USDJ <span class="v">$0.9998</span><span class="dn">-0.02%</span></div>
+  </div>
+</div>
+
+<!-- ═══ FEATURES ═══ -->
+<section class="sec" id="features" aria-label="STRX-Swap protocol features">
+  <div class="wrap">
+    <div class="sec-center">
+      <div class="sec-tag">Protocol Advantages</div>
+      <h2 class="sec-h">Built Different.<br/>Built for TRON.</h2>
+      <p class="sec-sub">STRX-Swap is engineered from the ground up to exploit TRON's native speed and low fees — delivering a DeFi experience that Ethereum-based DEXes simply cannot match.</p>
+    </div>
+    <div class="feat-grid">
+      <article class="feat-card reveal">
+        <div class="feat-num">01</div>
+        <div class="feat-icon">⚡</div>
+        <h3>3-Second Finality</h3>
+        <p>TRON's delegated proof-of-stake consensus finalizes swaps in under 3 seconds. No waiting for 12 Ethereum blocks — your tokens arrive nearly instantly.</p>
+      </article>
+      <article class="feat-card reveal">
+        <div class="feat-num">02</div>
+        <div class="feat-icon">🔀</div>
+        <h3>Smart Route Aggregation</h3>
+        <p>STRX-Swap simultaneously queries SunSwap V2, JustSwap, and 40+ TRON liquidity sources, splitting your order optimally to eliminate price impact on large trades.</p>
+      </article>
+      <article class="feat-card reveal">
+        <div class="feat-num">03</div>
+        <div class="feat-icon">◆</div>
+        <h3>STRX Staking Engine</h3>
+        <p>Stake your STRX tokens in our audited staking vault and earn up to 148% APY in daily on-chain rewards. Flexible lock periods with instant unstake available.</p>
+      </article>
+      <article class="feat-card reveal">
+        <div class="feat-num">04</div>
+        <div class="feat-icon">🛡️</div>
+        <h3>Anti-Bot Protection</h3>
+        <p>STRX-Swap's private mempool submission eliminates sandwich attacks and front-running bots that steal value from your swaps. Every trade is shielded by default.</p>
+      </article>
+      <article class="feat-card reveal">
+        <div class="feat-num">05</div>
+        <div class="feat-icon">🔒</div>
+        <h3>Fully Non-Custodial</h3>
+        <p>Smart contracts audited by CertiK and SlowMist. Your assets never leave your wallet until the swap or stake executes atomically on-chain. No trust required.</p>
+      </article>
+      <article class="feat-card reveal">
+        <div class="feat-num">06</div>
+        <div class="feat-icon">🌐</div>
+        <h3>Zero-KYC Access</h3>
+        <p>Connect any TronLink-compatible wallet and start trading or staking immediately. No account registration, no email, no identity verification — ever.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STAKING DEEP DIVE ═══ -->
+<section class="stake-section" id="staking" aria-label="STRX staking and rewards">
+  <div class="wrap">
+    <div class="stake-inner">
+      <div>
+        <div class="sec-tag">Stake &amp; Earn</div>
+        <h2 class="sec-h">Turn STRX Into<br/>a <span class="h-green">Daily Income</span></h2>
+        <p class="sec-sub">The STRX staking protocol distributes 70% of all protocol swap fees directly to stakers. The more STRX you stake, the larger your share of every swap on TRON.</p>
+        <div style="margin-top:36px;display:flex;flex-direction:column;gap:16px">
+          <div style="display:flex;align-items:flex-start;gap:16px" class="reveal">
+            <div style="width:42px;height:42px;border-radius:12px;background:rgba(0,255,136,.1);border:1px solid rgba(0,255,136,.2);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">📈</div>
+            <div><strong style="font-family:var(--fh);display:block;margin-bottom:4px">Compound Automatically</strong><span style="font-size:.88rem;color:var(--muted)">Enable auto-compound to reinvest rewards every epoch and maximize your APY without manual actions.</span></div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:16px" class="reveal">
+            <div style="width:42px;height:42px;border-radius:12px;background:rgba(0,255,136,.1);border:1px solid rgba(0,255,136,.2);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">⏱️</div>
+            <div><strong style="font-family:var(--fh);display:block;margin-bottom:4px">Rewards Every Block</strong><span style="font-size:.88rem;color:var(--muted)">STRX rewards accrue every TRON block (~3 seconds). Claim anytime with no minimum threshold.</span></div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:16px" class="reveal">
+            <div style="width:42px;height:42px;border-radius:12px;background:rgba(0,255,136,.1);border:1px solid rgba(0,255,136,.2);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">🏛️</div>
+            <div><strong style="font-family:var(--fh);display:block;margin-bottom:4px">Governance Power</strong><span style="font-size:.88rem;color:var(--muted)">Staked STRX doubles as governance weight. Vote on protocol upgrades, fee tiers, and new pair listings.</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="stake-cards">
+        <div class="s-card reveal">
+          <div class="s-card-icon">💎</div>
+          <h4>Flexible Staking</h4>
+          <p>Stake and unstake anytime. Best for liquidity-focused holders.</p>
+          <div class="s-val green">48% APY</div>
+        </div>
+        <div class="s-card reveal">
+          <div class="s-card-icon">🔐</div>
+          <h4>30-Day Lock</h4>
+          <p>Higher yield for committing 30 days. Rewards boosted 2×.</p>
+          <div class="s-val green">96% APY</div>
+        </div>
+        <div class="s-card reveal">
+          <div class="s-card-icon">🚀</div>
+          <h4>90-Day Vault</h4>
+          <p>Maximum rewards for diamond-hand STRX believers.</p>
+          <div class="s-val green">148% APY</div>
+        </div>
+        <div class="s-card featured reveal">
+          <div class="s-card-icon">🏆</div>
+          <h4>Total Rewards Distributed</h4>
+          <p>STRX distributed to stakers since protocol launch</p>
+          <div class="s-val gold">$48.2M</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TOP PAIRS ═══ -->
+<section class="sec" id="pairs" aria-label="Top STRX trading pairs">
+  <div class="wrap">
+    <div class="sec-center">
+      <div class="sec-tag">Liquidity</div>
+      <h2 class="sec-h">Top STRX-Swap<br/>Trading Pairs</h2>
+      <p class="sec-sub">The highest-volume TRC20 token pairs on STRX-Swap with real-time liquidity and LP reward rates.</p>
+    </div>
+    <div class="pairs-grid">
+      <div class="pair-row reveal"><div class="pair-left"><div class="pair-icons"><div class="pi" style="background:linear-gradient(135deg,#7b2fff,#00ff88);color:#000">S</div><div class="pi" style="background:#26a17b">₮</div></div><div><div class="pair-name">STRX / USDT</div><div class="pair-net">TRC-20 · SunSwap V2</div></div></div><div><div class="pair-vol">$18.4M/day</div><div class="pair-apr">LP APR: 62%</div></div></div>
+      <div class="pair-row reveal"><div class="pair-left"><div class="pair-icons"><div class="pi" style="background:linear-gradient(135deg,#7b2fff,#00ff88);color:#000">S</div><div class="pi" style="background:#26a17b">U</div></div><div><div class="pair-name">STRX / USDJ</div><div class="pair-net">TRC-20 · JustSwap</div></div></div><div><div class="pair-vol">$7.1M/day</div><div class="pair-apr">LP APR: 48%</div></div></div>
+      <div class="pair-row reveal"><div class="pair-left"><div class="pair-icons"><div class="pi" style="background:#26a17b">₮</div><div class="pi" style="background:#26a17b">U</div></div><div><div class="pair-name">USDT / USDJ</div><div class="pair-net">TRC-20 Stablecoin</div></div></div><div><div class="pair-vol">$44.8M/day</div><div class="pair-apr">LP APR: 22%</div></div></div>
+      <div class="pair-row reveal"><div class="pair-left"><div class="pair-icons"><div class="pi" style="background:#26a17b">₮</div><div class="pi" style="background:#0033c4;color:#fff">B</div></div><div><div class="pair-name">USDT / BTT</div><div class="pair-net">TRC-20 · TRON</div></div></div><div><div class="pair-vol">$9.2M/day</div><div class="pair-apr">LP APR: 38%</div></div></div>
+      <div class="pair-row reveal"><div class="pair-left"><div class="pair-icons"><div class="pi" style="background:linear-gradient(135deg,#7b2fff,#00ff88);color:#000">S</div><div class="pi" style="background:#f0a500;color:#000">S</div></div><div><div class="pair-name">STRX / SUN</div><div class="pair-net">TRC-20 · SunSwap</div></div></div><div><div class="pair-vol">$5.6M/day</div><div class="pair-apr">LP APR: 84%</div></div></div>
+      <div class="pair-row reveal"><div class="pair-left"><div class="pair-icons"><div class="pi" style="background:#26a17b">₮</div><div class="pi" style="background:#9333ea;color:#fff">W</div></div><div><div class="pair-name">USDT / WIN</div><div class="pair-net">TRC-20 · WinkLink</div></div></div><div><div class="pair-vol">$3.4M/day</div><div class="pair-apr">LP APR: 55%</div></div></div>
+      <div class="pair-row reveal"><div class="pair-left"><div class="pair-icons"><div class="pi" style="background:linear-gradient(135deg,#7b2fff,#00ff88);color:#000">S</div><div class="pi" style="background:#e84142">J</div></div><div><div class="pair-name">STRX / JST</div><div class="pair-net">TRC-20 · JustSwap</div></div></div><div><div class="pair-vol">$2.9M/day</div><div class="pair-apr">LP APR: 71%</div></div></div>
+      <div class="pair-row reveal"><div class="pair-left"><div class="pair-icons"><div class="pi" style="background:#26a17b">₮</div><div class="pi" style="background:#f0a500;color:#000">J</div></div><div><div class="pair-name">USDT / JST</div><div class="pair-net">TRC-20 · JustStable</div></div></div><div><div class="pair-vol">$6.8M/day</div><div class="pair-apr">LP APR: 31%</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ROADMAP ═══ -->
+<section class="sec" id="roadmap" aria-label="STRX-Swap roadmap">
+  <div class="wrap">
+    <div class="sec-center">
+      <div class="sec-tag">Roadmap</div>
+      <h2 class="sec-h">The STRX-Swap<br/>Journey Ahead</h2>
+    </div>
+    <div class="road-grid">
+      <div class="road-item reveal">
+        <div class="road-dot done">✓</div>
+        <div class="road-q">Q1 2025</div>
+        <h4>Protocol Launch</h4>
+        <p>DEX aggregation, STRX token, initial staking vaults, TronLink integration</p>
+      </div>
+      <div class="road-item reveal">
+        <div class="road-dot done">✓</div>
+        <div class="road-q">Q2 2025</div>
+        <h4>Staking V2</h4>
+        <p>Tiered vaults, auto-compound, governance module, CertiK audit complete</p>
+      </div>
+      <div class="road-item reveal">
+        <div class="road-dot active">◆</div>
+        <div class="road-q">Q3 2025</div>
+        <h4>Cross-Chain Bridge</h4>
+        <p>STRX bridge to ETH & BNB, native USDT ERC20↔TRC20 transfers, limit orders</p>
+      </div>
+      <div class="road-item reveal">
+        <div class="road-dot soon">○</div>
+        <div class="road-q">Q4 2025</div>
+        <h4>STRX Pro &amp; SDK</h4>
+        <p>Advanced trading interface, developer API, institutional liquidity desk, mobile app</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="cta-sec" aria-label="Start using STRX-Swap">
+  <div class="wrap">
+    <div class="cta-box">
+      <div class="cta-inner-row">
+        <div>
+          <div class="sec-tag">Get Started Free</div>
+          <h2 class="cta-h">Swap &amp; Stake<br/><span class="h-green">Your First STRX</span><br/>Today</h2>
+          <p class="cta-p">Connect TronLink, swap any TRC20 token for STRX, then stake it immediately to start earning daily on-chain rewards. No account. No KYC. 30 seconds.</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn-main" style="padding:16px 44px;font-size:.92rem" aria-label="Launch STRX-Swap">⚡ Launch STRX-Swap</button>
+          <button class="btn-outline" style="padding:14px 36px" aria-label="Read STRX-Swap docs">Read Documentation</button>
+          <span class="cta-note">340+ pairs · Audited · Non-custodial</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FAQ (20+ Q&A) ═══ -->
+<section class="faq-sec" id="faq" aria-label="STRX-Swap FAQ">
+  <div class="wrap">
+    <div class="sec-center">
+      <div class="sec-tag">Knowledge Base</div>
+      <h2 class="sec-h">Everything About<br/><span class="h-green">STRX-Swap</span> Answered</h2>
+      <p class="sec-sub">Comprehensive answers to all your questions about swapping, staking, rewards, and the STRX protocol.</p>
+    </div>
+    <div class="faq-wrap" itemscope itemtype="https://schema.org/FAQPage">
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">What is STRX-Swap?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">STRX-Swap is a TRON-native decentralized exchange aggregator and staking protocol. It simultaneously queries 40+ TRON DEXes including SunSwap V2 and JustSwap to route your TRC20 token swaps at the best possible rate, and offers an integrated staking vault where you can stake STRX tokens to earn up to 148% APY in daily on-chain rewards. Everything is non-custodial, permissionless, and requires no account registration.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">What is the STRX token and what is it used for?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">STRX is the native TRC20 utility and governance token of the STRX-Swap protocol. It has three primary uses: (1) Staking — lock STRX to earn a share of all protocol swap fees as daily rewards; (2) Governance — staked STRX grants voting power over protocol parameters, fee structures, and new feature proposals; (3) Fee Discounts — pay swap fees in STRX to receive a 50% reduction compared to the standard fee rate.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">How do I swap tokens on STRX-Swap?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">Swapping is a four-step process: (1) Click "Connect Wallet" and authorize TronLink or another supported wallet. (2) Select your input token (e.g., USDT TRC20) and output token (e.g., STRX) using the token selector dropdowns. (3) Enter the amount you want to swap — STRX-Swap instantly calculates the best route and shows your estimated output. (4) Review the rate, price impact, and route details, then click "Swap Now" and approve the transaction in your wallet. The swap settles on TRON in under 3 seconds.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">How do I stake STRX and earn rewards?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">To stake STRX: Connect your wallet, click the "Stake &amp; Earn" tab in the swap panel, choose your preferred vault tier (Flexible at 48% APY, 30-Day Lock at 96% APY, or 90-Day Vault at 148% APY), enter the amount of STRX to stake, and confirm the transaction. Rewards begin accruing from the next TRON block and are claimable at any time with no minimum amount. You can also enable auto-compound to automatically reinvest rewards for exponential growth.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">What APY can I earn by staking STRX?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">STRX staking offers three tiers: Flexible staking (no lock period) earns approximately 48% APY; 30-Day Lock staking earns approximately 96% APY (2× multiplier); 90-Day Vault earns up to 148% APY (3× multiplier). APY is dynamic and adjusts based on total STRX staked and protocol swap fee revenue — more trading volume on STRX-Swap directly increases staking yields. Historical APYs have consistently remained above 40% across all tiers.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">Can I unstake STRX before the lock period ends?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">For Flexible staking there is no lock period — you can unstake anytime with no penalty. For 30-Day and 90-Day Lock tiers, early unstaking is possible but incurs a 10% early withdrawal fee on the principal, which is redistributed to remaining stakers. Accrued rewards up to the unstake point are always kept in full regardless of early withdrawal. This design protects long-term stakers from liquidity gaming.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">What fees does STRX-Swap charge for swaps?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">STRX-Swap charges a protocol fee of 0.05% on each swap by default, split as follows: 70% goes to STRX stakers as rewards, 20% to liquidity providers, and 10% to the protocol treasury for development. If you pay the fee in STRX tokens, the effective fee is reduced to 0.025% (50% discount). Additionally, TRON network energy/bandwidth costs are typically under $0.005 per transaction — orders of magnitude cheaper than Ethereum. There are no hidden fees; the quote you see is always the exact output you receive.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">Which wallets are compatible with STRX-Swap?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">STRX-Swap supports all major TRON-compatible wallets including TronLink (browser extension and mobile), TokenPocket, imToken, BitKeep/Bitget Wallet, TronLink Pro, Math Wallet, and any WalletConnect-compatible TRON wallet. TronLink is the recommended primary wallet for the best STRX-Swap experience. Ledger hardware wallets connected through TronLink are also fully supported for maximum security.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">How does STRX-Swap find the best swap rate?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">STRX-Swap's Pathfinder algorithm simultaneously queries real-time liquidity data from 40+ TRON DEX pools including SunSwap V2, JustSwap, SunStable, and specialized TRC20 pools. It evaluates all possible direct and multi-hop routes (e.g., STRX → USDT → BTT is considered alongside STRX → BTT directly), factors in gas costs, slippage, and price impact, then optimally splits your order across multiple pools if doing so improves your net output. Quotes refresh every 5 seconds to reflect live market conditions.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">Is STRX-Swap audited and safe to use?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">Yes. All STRX-Swap smart contracts have been independently audited by CertiK and SlowMist — two of the most respected blockchain security firms. Audit reports are publicly available on our documentation site. The protocol is fully non-custodial, meaning your funds are only moved by the smart contract during an atomic swap or stake — the STRX-Swap team has zero access to user funds at any time. A bug bounty program with rewards up to $500,000 is live for any critical vulnerability disclosures.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">What is slippage tolerance and what should I set it to?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">Slippage tolerance is the maximum acceptable difference between the price you were quoted and the price at which your swap actually executes. On TRON, with its 3-second block times, slippage is rarely a concern for stablecoin pairs — 0.1% is usually sufficient. For STRX and other volatile TRC20 tokens, 0.5% covers most normal conditions. For large trades or low-liquidity pairs, use 1%. STRX-Swap's Auto mode analyzes the pair's 24h volatility and sets the optimal slippage automatically, which is the easiest option for most users.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">What is MEV / front-running protection and how does STRX-Swap prevent it?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">MEV (Maximal Extractable Value) bots monitor public blockchain mempools and detect pending swap transactions. They then submit their own transaction with higher priority fees to buy the token before you, forcing you to pay a higher price (front-running), or sandwich your transaction between a buy and sell. STRX-Swap submits all transactions through a private relay directly to TRON block validators, bypassing the public mempool entirely. This means bots cannot see your swap before it executes, protecting your trade value completely.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">How do I provide liquidity to STRX-Swap pools?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">Navigate to the "Pools" section, select a trading pair (e.g., STRX/USDT), and click "Add Liquidity." You'll deposit an equal value of both tokens into the pool and receive LP tokens representing your share. As a liquidity provider, you earn 20% of all swap fees generated by that pair, paid continuously in real time. LP tokens can also be staked in STRX-Swap's liquidity mining program for additional STRX rewards on top of base trading fees. APRs for LP positions currently range from 22% to 84% depending on the pair.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">Does STRX-Swap require KYC or an account?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">Absolutely not. STRX-Swap is a fully permissionless, decentralized protocol. There is no sign-up, no email, no identity verification, and no account of any kind. Your wallet address is your identity on the protocol. This is a core principle — DeFi should be accessible to anyone with an internet connection and a wallet, without gatekeepers. The only thing you need to start swapping or staking is a TRON-compatible wallet and some TRC20 tokens.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">What TRC20 tokens can I swap on STRX-Swap?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">STRX-Swap supports over 340 TRC20 token pairs at launch. Key supported tokens include USDT (TRC20), USDJ, USDD, TUSD, BTT, SUN, JST, WIN, NFT, LIVE, LBT, DICE, and all tokens with verified liquidity pools on SunSwap V2 or JustSwap. New tokens are added automatically when they reach a minimum liquidity threshold of $50,000 across the TRON DEX ecosystem. You can also paste any TRC20 contract address directly into the token selector to trade unlisted tokens (with an appropriate slippage warning).</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">What is auto-compound and how do I enable it?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">Auto-compound is a feature that automatically claims your accrued STRX staking rewards every 24 hours and restakes them in the same vault, so your principal grows continuously without requiring manual action. To enable it, open the Staking dashboard, click the settings icon on your active stake position, and toggle "Auto-compound: ON." There is a small keeper fee (0.3% of claimed rewards) to cover the gas cost of the automated transaction, but the compounding effect typically delivers 15–30% additional APY over manual claiming.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">How does STRX-Swap governance work?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">STRX governance is on-chain and fully decentralized. Any wallet with at least 100,000 staked STRX can submit a governance proposal. Proposals are voted on by all stakers weighted by their staked STRX balance. The voting period lasts 7 days. Proposals that pass with ≥60% approval and ≥5% of total staked STRX participating are automatically queued for execution via a 48-hour timelock. Governance covers: protocol fee changes, new vault tier parameters, token listing criteria, treasury allocation, and protocol upgrade ratification.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">What is impermanent loss and does it affect STRX-Swap stakers?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">Impermanent loss (IL) affects liquidity providers (LPs) who deposit token pairs into pools — it occurs when the price ratio between pooled tokens changes relative to when they were deposited. STRX stakers in the staking vaults are NOT exposed to impermanent loss because they are depositing a single asset (STRX only) into a staking contract, not a liquidity pool. Only users who add STRX to liquidity pools as LPs face potential IL, which is typically offset by their LP fee share (currently 20–84% APR depending on the pair).</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">Is there a STRX-Swap mobile app?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">A native STRX-Swap mobile app for iOS and Android is on the Q4 2025 roadmap. In the meantime, the STRX-Swap web interface at strx-swap.vercel.app is fully mobile-optimized and works seamlessly with the TronLink mobile app and TokenPocket mobile. Simply open TronLink mobile, tap the DApp browser icon, and navigate to strx-swap.vercel.app for a full mobile-native trading experience including staking and governance.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">What happens to STRX rewards if the protocol generates less fees?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">STRX staking rewards come from two sources: (1) Protocol fee revenue — 70% of all swap fees are distributed to stakers proportionally. This is variable and rises with trading volume. (2) STRX Emissions — a fixed daily STRX emission schedule supplements fee revenue to maintain a minimum baseline APY of 12% even in low-volume periods. The STRX emission schedule is governed by the community and was designed conservatively to remain sustainable through a 10-year runway without depleting the protocol treasury.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">Where can I see the STRX-Swap smart contract addresses?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">All official STRX-Swap smart contract addresses are published in our documentation at the canonical URL strx-swap.vercel.app. Key contracts include: the STRX Token contract (TRC20), the Router/Aggregator contract, the Staking Vault V2 contract, the Governance Timelock, and the Treasury Multisig. All contracts are open-source, verified on TRONSCAN, and link directly to their CertiK audit reports. Always verify you are interacting with official contract addresses before approving any transaction.</div></div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" tabindex="0" role="button" aria-expanded="false"><span itemprop="name">Does STRX-Swap support limit orders?</span><span class="faq-ic">+</span></div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div class="faq-a-inner" itemprop="text">Limit order functionality is currently in development and scheduled for the Q3 2025 roadmap release alongside the cross-chain bridge. Limit orders on STRX-Swap will allow you to set a target price for any TRC20 pair — the protocol's keeper network monitors prices and executes your order automatically when the market reaches your specified rate. Unlike centralized exchange limit orders, STRX-Swap limit orders are fully on-chain and non-custodial: your funds remain in your wallet until the order executes.</div></div>
+      </div>
+
+    </div><!-- /faq-wrap -->
+  </div>
+</section>
+</main>
+
+<!-- ═══ FOOTER ═══ -->
+<footer role="contentinfo">
+  <div class="wrap">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a href="/" class="logo" aria-label="STRX-Swap">
+          <div class="logo-hex" style="width:34px;height:34px;font-size:.8rem" aria-hidden="true">S</div>
+          <span class="s">STRX</span><span class="x">-Swap</span>
+        </a>
+        <p>TRON's premier DEX aggregator &amp; staking protocol. Best-rate TRC20 swaps, up to 148% APY staking, MEV protection, fully audited. Built on TRON.</p>
+        <div class="ft-socials" style="margin-top:20px">
+          <a href="#" class="ft-social" aria-label="Twitter">𝕏</a>
+          <a href="#" class="ft-social" aria-label="Telegram">✈</a>
+          <a href="#" class="ft-social" aria-label="Discord">◈</a>
+          <a href="#" class="ft-social" aria-label="GitHub">⌥</a>
+        </div>
+      </div>
+      <div class="ft-col">
+        <h5>Protocol</h5>
+        <a href="#swap">Swap Tokens</a>
+        <a href="#staking">Stake STRX</a>
+        <a href="#pairs">Top Pairs</a>
+        <a href="#">Add Liquidity</a>
+        <a href="#">Governance</a>
+      </div>
+      <div class="ft-col">
+        <h5>Developers</h5>
+        <a href="#">Documentation</a>
+        <a href="#">API Reference</a>
+        <a href="#">Smart Contracts</a>
+        <a href="#">CertiK Audit</a>
+        <a href="#">Bug Bounty</a>
+      </div>
+      <div class="ft-col">
+        <h5>Community</h5>
+        <a href="#">Twitter / X</a>
+        <a href="#">Telegram</a>
+        <a href="#">Discord</a>
+        <a href="#">GitHub</a>
+        <a href="#">Blog</a>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© 2025 STRX-Swap Protocol. All rights reserved. · <a href="https://strx-swap.vercel.app">strx-swap.vercel.app</a></span>
+      <div style="display:flex;gap:22px"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Risk Disclosure</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ SCRIPTS ═══ -->
+<script>
+/* Custom cursor */
+const cur = document.getElementById('cur');
+const ring = document.getElementById('cur-ring');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px'});
+(function animRing(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(animRing)})();
+document.querySelectorAll('button,a,.tok-pick,.tb-bal').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cur.style.transform='translate(-50%,-50%) scale(2)';ring.style.transform='translate(-50%,-50%) scale(1.6)';ring.style.borderColor='rgba(0,255,136,.7)'});
+  el.addEventListener('mouseleave',()=>{cur.style.transform='translate(-50%,-50%) scale(1)';ring.style.transform='translate(-50%,-50%) scale(1)';ring.style.borderColor='rgba(0,255,136,.4)'});
+});
+
+/* Tabs */
+document.querySelectorAll('.p-tab').forEach(tab=>{
+  tab.addEventListener('click',function(){
+    document.querySelectorAll('.p-tab').forEach(t=>{t.classList.remove('active');t.setAttribute('aria-selected','false')});
+    this.classList.add('active');this.setAttribute('aria-selected','true');
+    const which=this.dataset.tab;
+    document.getElementById('swap-content').style.display=which==='swap'?'block':'none';
+    document.getElementById('stake-content').style.display=which==='stake'?'block':'none';
+  });
+});
+
+/* FAQ */
+document.querySelectorAll('.faq-q').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item=btn.closest('.faq-item'),open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(el=>{el.classList.remove('open');el.querySelector('.faq-q').setAttribute('aria-expanded','false')});
+    if(!open){item.classList.add('open');btn.setAttribute('aria-expanded','true')}
+  });
+  btn.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();btn.click()}});
+});
+
+/* Slippage */
+document.querySelectorAll('.slip-opt').forEach(btn=>{
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.slip-opt').forEach(b=>{b.classList.remove('on');b.setAttribute('aria-pressed','false')});
+    this.classList.add('on');this.setAttribute('aria-pressed','true');
+  });
+});
+
+/* Swap arrow rotate */
+document.querySelector('.sw-btn').addEventListener('click',function(){
+  this.style.transform='rotate('+( (this._rot=(this._rot||0)+180) )+'deg) scale(1.1)';
+  setTimeout(()=>{this.style.transform='rotate('+this._rot+'deg)'},400);
+});
+
+/* Live simulated rate */
+setInterval(()=>{
+  const base=48.3+(Math.random()-.5)*1.2;
+  const el=document.getElementById('live-rate');
+  if(el) el.textContent=`1 USDT = ${base.toFixed(1)} STRX`;
+  const inputs=document.querySelectorAll('.tok-inp');
+  if(inputs[1]){const out=(500*base).toLocaleString('en-US',{minimumFractionDigits:0,maximumFractionDigits:0});inputs[1].value=out;}
+},4500);
+
+/* Live reward counter ticking */
+let rewardBase=1847.32;
+setInterval(()=>{
+  rewardBase+=0.014;
+  const el=document.getElementById('reward-counter');
+  if(el) el.textContent=rewardBase.toFixed(2);
+},3000);
+
+/* Scroll reveal */
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target)}});
+},{threshold:.1});
+document.querySelectorAll('.reveal,.feat-card,.pair-row,.road-item,.stat-card').forEach(el=>{obs.observe(el)});
+</script>
+  <script src="./modernizr-3.12.0.js" type="module"></script>
+
+</body>
+</html>
